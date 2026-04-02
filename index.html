@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - 现代课程学习平台</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>EduLearn</h1>
+            </div>
+            <nav class="nav-links">
+                <a href="#courses">课程</a>
+                <a href="#features">特色</a>
+                <a href="#testimonials">评价</a>
+                <a href="#pricing">价格</a>
+                <a href="#contact">联系我们</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline">登录</button>
+                <button class="btn btn-primary">注册</button>
+            </div>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 英雄区 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>解锁您的学习潜力</h1>
+                <p>探索我们精心设计的课程，由行业专家授课，帮助您实现职业目标和个人成长。</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">开始学习</button>
+                    <button class="btn btn-outline">了解更多</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">注册学员</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">精品课程</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">学员满意度</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20education%20website%20hero%20image%20with%20students%20learning%20online&image_size=landscape_16_9" alt="在线学习">
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程分类 -->
+    <section id="courses" class="courses-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>热门课程</h2>
+                <p>探索我们最受欢迎的课程，涵盖各个领域的专业知识</p>
+            </div>
+            <div class="course-categories">
+                <button class="category-btn active">全部</button>
+                <button class="category-btn">编程开发</button>
+                <button class="category-btn">商业管理</button>
+                <button class="category-btn">设计创意</button>
+                <button class="category-btn">数据分析</button>
+                <button class="category-btn">个人发展</button>
+            </div>
+            <div class="courses-grid">
+                <!-- 课程卡片 1 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=web%20development%20course%20thumbnail&image_size=square" alt="Web开发基础">
+                        <div class="course-badge">热门</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">编程开发</div>
+                        <h3>Web开发基础</h3>
+                        <p>从HTML、CSS到JavaScript，全面掌握前端开发技能</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.9
+                            </span>
+                            <span class="course-students">1,200+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥299</span>
+                            <span class="current-price">¥199</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 课程卡片 2 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=data%20analysis%20course%20thumbnail&image_size=square" alt="数据分析入门">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">数据分析</div>
+                        <h3>数据分析入门</h3>
+                        <p>学习Python和Excel进行数据处理和可视化</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.7
+                            </span>
+                            <span class="course-students">850+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥399</span>
+                            <span class="current-price">¥249</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 课程卡片 3 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=ui%20ux%20design%20course%20thumbnail&image_size=square" alt="UI/UX设计">
+                        <div class="course-badge">新课</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">设计创意</div>
+                        <h3>UI/UX设计基础</h3>
+                        <p>学习用户界面和用户体验设计的核心原则</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </span>
+                            <span class="course-students">620+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥349</span>
+                            <span class="current-price">¥219</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 课程卡片 4 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=business%20management%20course%20thumbnail&image_size=square" alt="商业管理">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">商业管理</div>
+                        <h3>创业基础</h3>
+                        <p>学习如何创建和管理自己的企业</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.6
+                            </span>
+                            <span class="course-students">580+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥499</span>
+                            <span class="current-price">¥299</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 课程卡片 5 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=personal%20development%20course%20thumbnail&image_size=square" alt="个人发展">
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">个人发展</div>
+                        <h3>时间管理技巧</h3>
+                        <p>提高效率，平衡工作和生活</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.9
+                            </span>
+                            <span class="course-students">950+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥199</span>
+                            <span class="current-price">¥99</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 课程卡片 6 -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=machine%20learning%20course%20thumbnail&image_size=square" alt="机器学习">
+                        <div class="course-badge">热门</div>
+                    </div>
+                    <div class="course-content">
+                        <div class="course-category">编程开发</div>
+                        <h3>机器学习入门</h3>
+                        <p>学习机器学习的基本概念和应用</p>
+                        <div class="course-meta">
+                            <span class="course-rating">
+                                <i class="fas fa-star"></i> 4.8
+                            </span>
+                            <span class="course-students">1,100+ 学员</span>
+                        </div>
+                        <div class="course-price">
+                            <span class="original-price">¥599</span>
+                            <span class="current-price">¥349</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-more">
+                <button class="btn btn-outline">查看更多课程</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 特色功能 -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>为什么选择 EduLearn</h2>
+                <p>我们提供独特的学习体验，帮助您实现学习目标</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>高质量课程</h3>
+                    <p>由行业专家精心设计和教授的课程，确保内容的专业性和实用性</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>随时随地学习</h3>
+                    <p>支持多设备访问，让您可以在任何时间、任何地点学习</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>认证证书</h3>
+                    <p>完成课程后获得专业认证证书，提升您的职业竞争力</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>互动学习</h3>
+                    <p>通过讨论区和直播课程，与讲师和同学进行互动交流</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>学习进度跟踪</h3>
+                    <p>实时跟踪您的学习进度，帮助您保持学习动力</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>职业支持</h3>
+                    <p>提供简历指导和就业推荐，帮助您实现职业目标</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学员评价 -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>学员评价</h2>
+                <p>听听我们的学员怎么说</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"EduLearn的Web开发课程非常棒，讲师讲解清晰，内容实用。我通过这门课程找到了一份前端开发的工作，非常感谢！"</p>
+                    <div class="testimonial-author">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20man%20headshot&image_size=square" alt="学员头像">
+                        <div class="author-info">
+                            <h4>李明</h4>
+                            <p>前端开发工程师</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"数据分析课程让我对数据有了全新的认识，现在我能够利用数据做出更明智的商业决策。课程内容深入浅出，非常适合初学者。"</p>
+                    <div class="testimonial-author">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20woman%20headshot&image_size=square" alt="学员头像">
+                        <div class="author-info">
+                            <h4>张华</h4>
+                            <p>市场分析师</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"UI/UX设计课程非常实用，学到了很多专业技巧。课程作业和项目让我能够将理论知识应用到实际中，收获很大。"</p>
+                    <div class="testimonial-author">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=young%20professional%20headshot&image_size=square" alt="学员头像">
+                        <div class="author-info">
+                            <h4>王芳</h4>
+                            <p>UI设计师</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 价格方案 -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>价格方案</h2>
+                <p>选择最适合您的学习计划</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>基础版</h3>
+                        <div class="pricing-price">
+                            <span class="price">¥99</span>
+                            <span class="period">/月</span>
+                        </div>
+                        <p>适合个人学习者</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 访问10门课程</li>
+                            <li><i class="fas fa-check"></i> 基础学习资料</li>
+                            <li><i class="fas fa-check"></i> 课程讨论区</li>
+                            <li><i class="fas fa-check"></i> 学习进度跟踪</li>
+                            <li><i class="fas fa-times"></i> 无认证证书</li>
+                            <li><i class="fas fa-times"></i> 无一对一辅导</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-outline">选择方案</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-header">
+                        <h3>专业版</h3>
+                        <div class="pricing-badge">最受欢迎</div>
+                        <div class="pricing-price">
+                            <span class="price">¥199</span>
+                            <span class="period">/月</span>
+                        </div>
+                        <p>适合专业人士</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 访问所有课程</li>
+                            <li><i class="fas fa-check"></i> 全部学习资料</li>
+                            <li><i class="fas fa-check"></i> 优先参与讨论</li>
+                            <li><i class="fas fa-check"></i> 详细学习报告</li>
+                            <li><i class="fas fa-check"></i> 认证证书</li>
+                            <li><i class="fas fa-times"></i> 无一对一辅导</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-primary">选择方案</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>企业版</h3>
+                        <div class="pricing-price">
+                            <span class="price">¥399</span>
+                            <span class="period">/月</span>
+                        </div>
+                        <p>适合企业团队</p>
+                    </div>
+                    <div class="pricing-features">
+                        <ul>
+                            <li><i class="fas fa-check"></i> 团队无限访问</li>
+                            <li><i class="fas fa-check"></i> 定制学习计划</li>
+                            <li><i class="fas fa-check"></i> 专属讨论区</li>
+                            <li><i class="fas fa-check"></i> 团队学习分析</li>
+                            <li><i class="fas fa-check"></i> 企业认证证书</li>
+                            <li><i class="fas fa-check"></i> 一对一辅导</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-outline">选择方案</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>联系我们</h2>
+                <p>有任何问题？请随时联系我们</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>地址</h4>
+                            <p>北京市海淀区中关村大街1号</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>电话</h4>
+                            <p>400-123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>邮箱</h4>
+                            <p>contact@edulearn.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>工作时间</h4>
+                            <p>周一至周五 9:00-18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">姓名</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">邮箱</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">主题</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">留言</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">发送留言</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>EduLearn</h2>
+                    <p>解锁您的学习潜力，实现职业目标</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="#courses">课程</a></li>
+                        <li><a href="#features">特色</a></li>
+                        <li><a href="#testimonials">评价</a></li>
+                        <li><a href="#pricing">价格</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>课程分类</h3>
+                    <ul>
+                        <li><a href="#">编程开发</a></li>
+                        <li><a href="#">商业管理</a></li>
+                        <li><a href="#">设计创意</a></li>
+                        <li><a href="#">数据分析</a></li>
+                        <li><a href="#">个人发展</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>支持</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">常见问题</a></li>
+                        <li><a href="#">隐私政策</a></li>
+                        <li><a href="#">服务条款</a></li>
+                        <li><a href="#">退款政策</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EduLearn. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
